@@ -10,7 +10,7 @@
 [Drive Laporan](https://drive.google.com/drive/folders/1h1f83ShfT5cyF6FsXdYe4jCGP5TQys9u?usp=drive_link)
 | No  | Tgl  | Pertemuan ke  | Topik  | Laporan | Repository |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | 
-|  1 | 03-09-2026  | 01  | Pengenalan Mobile Programming dan Setup Lingkungan  | [Modul 01]() | [Program](https://github.com/250605110073-commits/MODUL-1) |
+|  1 | 03-09-2026  | 01  | Pengenalan Mobile Programming dan Setup Lingkungan  | [Modul 01](https://drive.google.com/file/d/1NidHXhBcbN7xz-tK6GKGJiHNyPnnvKjY/view?usp=drive_link) | [Program](https://github.com/250605110073-commits/MODUL-1) |
 |  2 | 03-09-2026  | 01  | Widget Row dan Column  | [Modul 02](https://drive.google.com/file/d/152WYiW_XfLV7AEviijN32igaAWTHJhbL/view?usp=drive_link) | [Program](https://github.com/250605110073-commits/MODUL_2) |
 |  3 | 10-09-2026  | 02  | Pengaturan Layout Row dan Column di Flutter  | [Modul 03](https://drive.google.com/file/d/10zzDvisSxw5KgqJf6GFlA7ZxbKN2MKLm/view?usp=drive_link) | [Program](https://github.com/250605110073-commits/MODUL-3) |
 |  4 | 10-09-2026  | 02  | Widget Flexible dan Expanded  | [Modul 04](https://drive.google.com/file/d/1I_y4r7D_5jEXCJ1uO0Q1OsgejX6mEcKL/view?usp=drive_link) | [Program](https://github.com/250605110073-commits/MODUL-4) |
